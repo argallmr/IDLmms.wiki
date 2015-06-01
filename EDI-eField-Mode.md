@@ -9,12 +9,9 @@ EDI L1A E-field data is initially in the spinning EDI sensor coordinate system. 
 
 1. Read L1A data with `mms_edi_read_efieldmode.pro`
 2. Rotate data into BCS using `mms_instr_xxyz2ocs.pro`
-
-To calculate the electric field from this data using `Bestarg`, I also need to perform the following tasks:
-
 3. Calculate the gun positions on the virtual spacecraft using `mms_intr_origins_ocs.pro`
 
-All of this is wrapped up in the function `mms_fg_bcs.pro`. Here is an example.
+Step 3 is required in order to calculate the electric field using `Bestarg`. All of these steps are wrapped-up in the function `mms_edi_bcs.pro`. Here is an example.
 
 ```
 ;Data and calibration file names
@@ -80,14 +77,14 @@ Next, we need to despin and rotate into GSE. The basic process is:
 
 1. Get EDI data in BCS coordinates with `mms_edi_bcs.pro`
 2. Read attitude data with `mms_fdoa_read_defatt.pro`
-3. Obtain data in SMPA with `mms_fdoa_xbcs2smpa.pro`
+3. Rotate data into SMPA with `mms_fdoa_xbcs2smpa.pro`
 4. Read sunpulse data with `mms_dss_read_sunpulse.pro`
 5. Transform from SMPA to DMPA by despinning with `mms_dss_xdespin.pro`
   * Get spin phase with `mms_dss_sunpulse2phase.pro`
 6. Transform to GSI with `mms_fdoa_xgei2despun.pro`
 7. Rotate to GSE with `cxform.pro`
 
-All of this is wrapped up in the function `mms_edi_gse.pro`. Here is an example:
+All of this is wrapped-up in the function `mms_edi_gse.pro`. Here is an example:
 
 ```
 ;EDI and Sunpulse file names
