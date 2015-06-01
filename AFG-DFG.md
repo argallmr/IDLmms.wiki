@@ -5,7 +5,7 @@
 
 ## Calibrate and Orthogonalize
 
-Fluxgate L1A data is initially uncalibrated and in a non-orthogonal sensor 123 coordinate system. The strategy to process L1A data is to do the following:
+Fluxgate L1A data is initially uncalibrated and in the spinning, non-orthogonal sensor 123 coordinate system. The strategy to process L1A into L1B data is to do the following:
 
 1. Read L1A data with `mms_fg_read_l1a.pro`
 2. Read hi- and lo-range calibration files with `mms_fg_read_cal.pro`
@@ -50,7 +50,7 @@ IDL> help, fg_bcs
 
 ## Despin and Rotate into GSE
 
-The final steps to get to L1B is to despin. Then L2(PRE) is rotated into GSE coordinates. The basic process is
+To reach QL, L2PRE or L2 levels, we need to despin and rotate into GSE. The basic process is:
 
 1. Obtain data in SMPA with `mms_fg_bcs.pro`
 2. Read sunpulse data with `mms_dss_read_sunpulse.pro`
@@ -95,7 +95,7 @@ IDL> help, fg_gse
 
 ## Read Data Products
 
-Official L1A, L1B, QL, and calibration data files can be read with:
+Official L1A, L1B, QL, and calibration data files can be read using the `mms_fg_read_*` programs.
 
 ```
 ;File names
@@ -113,7 +113,7 @@ hiCal  = mms_fg_read_cal(loCal_file)
 loCal  = mms_fg_read_cal(loCal_file)
 ```
 
-Show what is in each returned structure
+Each program returns a data structure with the following contents:
 
 ```
 IDL> help, fg_l1a
