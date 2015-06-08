@@ -13,6 +13,5 @@ Utility functions for working with MMS data
 | mms_instr_origins_ocs   | Instrument CS origins in OCS |
 | mms_instr_xxyz2instr    | Transformation from one CS to another |
 | mms_instr_xxyz2ocs      | Transformation from one CS to OCS |
-| mms_dissect_varname     | Dissect an variable name into parts |
 
 [mms_find_file]: https://github.com/argallmr/MMS/wiki/mms_find_file
