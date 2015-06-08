@@ -4,7 +4,7 @@ In the sidebar, you will find links describing how to calibrate, process, and vi
 
 ## Git Repos
 
-Note that this repo requires the repos below. If you prefer a zip file that you can install on your own, see the next section.
+This repo depends on the repositories below. You will need to clone those also. If you prefer a zip file, see the next section.
 
 * [General IDL library](https://github.com/argallmr/MrIDLlib.git)
 * [CDF library](https://github.com/argallmr/CDF.git)
