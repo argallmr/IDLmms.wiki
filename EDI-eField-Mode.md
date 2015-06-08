@@ -2,8 +2,11 @@
 
 `mms_edi_*` programs handle electric field mode data from the Electron Drift Instrument.
 
+* [Rotate to BCS](rotate-into-bcs)
+* [Despin and Rotate into GSE](despin-and-rotate-into-gse)
+* [Read Data Products](read-data-products)
 
-## Get into BCS
+## Rotate into BCS
 
 EDI L1A E-field data is initially in the spinning EDI sensor coordinate system. The strategy to process L1A data and get into the spacecraft body system is to:
 
