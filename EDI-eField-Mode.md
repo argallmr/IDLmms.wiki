@@ -2,9 +2,9 @@
 
 `mms_edi_*` programs handle electric field mode data from the Electron Drift Instrument.
 
-* [Rotate to BCS](rotate-into-bcs)
-* [Despin and Rotate into GSE](despin-and-rotate-into-gse)
-* [Read Data Products](read-data-products)
+* [Rotate to BCS](#rotate-into-bcs)
+* [Despin and Rotate into GSE](#despin-and-rotate-into-gse)
+* [Read Data Products](#read-data-products)
 
 ## Rotate into BCS
 
