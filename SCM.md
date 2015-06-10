@@ -2,6 +2,9 @@
 
 `mms_sc_*` programs are for the searchcoil magnetometer.
 
+* [Calibrate](#calibrate)
+* [Despin and Rotate into GSE](#despin-and-rotate-into-gse)
+* [Read Data Products](#read-data-products)
 
 ## Calibrate
 
