@@ -16,7 +16,7 @@ Bestarg is a program that attempts to determine the distance and direction that 
 
 Preprocessing of Cluster data caused Bestarg to get wrapped up inside of what is called EDI PISO. EDI PISO was intended to automate Bestarg -- taking raw EDI data, calculating the drift step, drift velocity, and electric field, and rotating it into various coordinate systems.
 
-For MMS, much of the preprocessing has already been taken care of in the form of beam files -- EDI's level 1A data product. As a result, most of EDI PISO is no longer required. Our goal for MMS is to extract Bestarg from EDI PISO.
+For MMS, much of the preprocessing has already been taken care of in the form of beam files -- EDI's level 1A data product. As a result, most of EDI PISO is no longer required. Our goal is to extract Bestarg from EDI PISO and make it work with MMS data.
 
 ## Test Case
 
