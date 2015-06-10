@@ -2,6 +2,10 @@
 
 `mms_fg_*` programs are for both AFG and DFG.
 
+* [Calibrate & Orthogonalize](#calibrate-and-orthogonalize)
+* [Despin and Rotate into GSE](#despin-and-rotate-into-gse)
+* [Read Data Products](#read-data-products)
+
 
 ## Calibrate and Orthogonalize
 
